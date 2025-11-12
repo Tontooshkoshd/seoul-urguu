@@ -1,0 +1,45 @@
+body {
+    font-family: var(--font-body);
+    color: #0C6B73;
+}
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    letter-spacing: 0.01em;
+}
+p, li, a, span, button {
+    font-family: var(--font-body);
+}
+html, body {
+    overflow-x: hidden;
+    background: #fff;
+    color: #0C6B73;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont;
+    overscroll-behavior: none;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y proximity;
+}
+@media (max-width: 1300px){
+    html{
+        scroll-snap-type: none;
+    }
+}
+html { font-size: 16px; }
+@media (min-width: 1280px){ html { font-size: 17px; } }
+@media (min-width: 1536px){ html { font-size: 18px; } }
+
+section { scroll-margin-top: var(--header-h); }
+
+.section { padding: 0;
+    overflow: visible;
+}
+.section > .container { padding-block: clamp(32px, 6vw, 64px); }
+
+.panel img {
+    max-height: 60svh;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+}

@@ -1,0 +1,10 @@
+:root {
+    --header-h: 72px;
+    --font-heading: 'Manrope', 'Noto Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    --font-body: 'Noto Sans', 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    --about-pad-y: clamp(56px, 8vh, 96px);
+    --about-gap: clamp(20px, 3vw, 36px);
+    --about-title-mb: 1.2rem;
+    --about-list-gap: .6rem;
+}
+

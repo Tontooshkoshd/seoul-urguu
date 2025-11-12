@@ -1,0 +1,132 @@
+/* === ABOUT-4 SECTION FIX === */
+#about-4 {
+    position: relative;
+    color: #fff;
+    scroll-margin-top: 0;
+    margin-top: calc(-1 * var(--header-h));
+    padding-top: var(--header-h);
+}
+
+#about-4 .about4-title {
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+#about-4 .about4-text {
+    color: rgba(255,255,255,0.95);
+    text-shadow: 0 1px 8px rgba(0,0,0,0.4);
+}
+
+/* CONTACT BOX */
+#about-4 .contact-box {
+    margin-top: 3rem;
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    padding: 2rem 3rem;
+    border-radius: 1.5rem;
+    color: #fff;
+    box-shadow: 0 15px 45px -10px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255,255,255,0.25);
+    animation: fadeUp 1s ease-out forwards;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+#about-4 .contact-box.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#about-4 .contact-box h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #F8D77D;
+    margin-bottom: 0.75rem;
+}
+
+#about-4 .contact-box p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+#about-4 .contact-box a {
+    color: #fff;
+    font-weight: 500;
+    text-decoration: underline;
+    transition: color .3s ease;
+}
+
+#about-4 .contact-box a:hover {
+    color: #F8D77D;
+}
+
+/* bottom bar pinned to the very bottom edge */
+.about4-bottombar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 14px clamp(12px,3vw,24px) calc(14px + env(safe-area-inset-bottom));
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255,255,255,0.18);
+    z-index: 9999;
+}
+
+.about4-bottombar .row{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(8px, 2vw, 24px);
+    color: #fff;
+    font-weight: 600;
+}
+
+.about4-bottombar .label{
+    color: #F8D77D;
+    margin-right: 4px;
+}
+
+.about4-bottombar a{
+    color: #fff;
+    text-decoration: none;
+    transition: color .2s ease, opacity .2s ease;
+    opacity: .95;
+}
+.about4-bottombar a:hover{
+    color: #F8D77D;
+    opacity: 1;
+}
+
+.about4-bg, .about4-overlay { z-index: 0; }
+
+@media (max-width: 768px){
+    #about-4{
+        min-height: auto;
+        padding: clamp(96px, 18vh, 132px) 20px clamp(160px, 22vh, 220px);
+        overflow: visible;
+    }
+    #about-4 .about-text{
+        padding-bottom: clamp(72px, 12vh, 120px);
+    }
+    .about4-bottombar{
+        position: relative;
+        bottom: auto;
+        background: rgba(0, 0, 0, 0.55);
+        border-top: none;
+        border-radius: 18px;
+        margin: 36px auto 0;
+        width: min(480px, 100%);
+    }
+    .about4-bottombar .row{
+        font-size: 0.95rem;
+    }
+}

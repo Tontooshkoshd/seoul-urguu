@@ -1,0 +1,58 @@
+/* ===== NAVBAR ===== */
+header {
+    @apply fixed top-0 left-0 w-full z-50 flex items-center justify-center transition-all duration-300;
+    min-height: var(--header-h);
+    background-color: white;
+}
+header nav {
+    @apply container mx-auto flex justify-between items-center px-5 2xl:px-0;
+}
+
+header.nav-collapsed {
+    background: rgba(255,255,255,.5);
+    transform: translateY(-100%);
+    transition: transform 0.3s ease;
+}
+
+.nav-links {
+    @apply hidden md:flex items-center gap-8 transition-opacity duration-300;
+}
+.nav-links a {
+    @apply text-[#000000] opacity-90 font-medium hover:text-[#D89B1C] transition-colors;
+    font-size: 18px;
+}
+
+.nav-ink {
+    position: relative;
+    font-weight: 500;
+    color: #000000;
+    padding-bottom: 4px;
+    transition: color 0.25s ease, font-weight 0.25s ease;
+}
+
+.nav-ink::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 100%;
+    background: #D89B1C;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+    border-radius: 9999px;
+    opacity: 0.8;
+}
+
+.nav-ink:hover,
+.nav-ink:focus-visible {
+    color: #D89B1C;
+    font-weight: 600;
+}
+
+.nav-ink:hover::after,
+.nav-ink:focus-visible::after {
+    transform: scaleX(1);
+}
+

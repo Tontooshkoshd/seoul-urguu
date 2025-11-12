@@ -1,0 +1,8 @@
+/* ===== BUTTONS ===== */
+.btn-primary {
+    @apply rounded-xl bg-[#D89B1C] text-white px-5 py-2.5 text-base hover:opacity-90 transition;
+}
+.btn-ghost {
+    @apply rounded-xl border border-[#D89B1C] text-[#D89B1C] px-5 py-2.5 text-base hover:bg-[#D89B1C] hover:text-white transition;
+}
+

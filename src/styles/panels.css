@@ -1,0 +1,9 @@
+/* ===== PANELS ===== */
+@media (min-width:1024px){
+    .panel:not(.hero){
+        min-height: calc(100svh - var(--header-h));
+        display: grid;
+        align-items: center;
+    }
+}
+

@@ -1,0 +1,253 @@
+/* ABOUT general and unified layout */
+#about-4 img {
+    display: block;
+    width: auto;
+    object-fit: cover;
+    position: absolute;
+}
+
+.about-block img {
+    transition: transform 0.5s ease;
+}
+.about-block img:hover {
+    transform: scale(1.03);
+}
+
+/* About-5 bg animation */
+.about5-bg {
+    background-size: cover;
+    background-position: center;
+    transform-origin: center;
+    animation: about4-zoom 18s ease-in-out forwards;
+    filter: brightness(1.05);
+}
+@keyframes about5-zoom {
+    0%   { transform: scale(1) translateY(0); filter: brightness(0.8); opacity: 0; }
+    100% { transform: scale(1.15) translateY(3%); filter: brightness(1); opacity: 1; }
+}
+
+/* Unified About layout */
+.about-section .about-image {
+    position: static !important;
+    inset: auto !important;
+    right: auto !important;
+    left: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    margin: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    overflow: visible;
+}
+
+.about-section{
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: minmax(520px, 0.95fr) minmax(560px, 1.05fr);
+    align-items: center;
+    gap: clamp(20px, 3vw, 36px);
+    padding: clamp(56px, 8vh, 96px) clamp(20px, 5vw, 64px);
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.about-section .about-text{
+    place-self: center;         /* grid дотор босоо/хэвтээ хоёуланг нь center */
+    justify-content: center;    /* дотроо босоогоор төв */
+    align-items: center;        /* дотроо хэвтээгээр төв (текстээ зүүнээр үлдээх бол доорх мөрийг хэрэглэ) */
+    margin: 0 auto ;
+    text-align: left;
+    padding-right: clamp(0px, 1vw, 20px);
+    overflow: visible;
+}
+
+
+
+.about-section .about-image{
+    justify-self: center;
+    align-self: center;
+    position: relative;
+    overflow: visible;
+}
+
+.about-section .about-image img{
+    width: min(820px, 100%);
+    height: min(60vh, 520px);
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px -20px rgba(0,0,0,.18);
+    transform: none;
+    transition: transform .5s ease;
+}
+.about-section .about-image img:hover{ transform: scale(1.02); }
+
+@media (max-width: 1280px){
+    .about-section{
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+        min-height: auto;
+        padding: clamp(52px, 7vw, 80px) clamp(24px, 5vw, 56px);
+    }
+    .about-section .about-image img{
+        width: 100%;
+        height: clamp(320px, 48vh, 480px);
+    }
+}
+
+@media (max-width: 1024px){
+    .about-section{
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: clamp(48px, 8vh, 72px) clamp(20px, 6vw, 48px);
+        gap: clamp(24px, 4vw, 40px);
+    }
+    .about-section .about-image{
+        width: 100%;
+    }
+    .about-section .about-image img{
+        width: 100%;
+        height: clamp(260px, 45vh, 400px);
+        border-radius: 18px;
+    }
+    .about-section .about-text{
+        align-items: flex-start;
+        padding-right: 0;
+    }
+}
+
+.about-section.about-alt{ background-image: linear-gradient(to bottom right, #0A3A3F, #0C6B73); color: #fff; }
+.about-section.about-alt .about-text p,
+.about-section.about-alt .about-text li{ color: rgba(255,255,255,.9); }
+
+.about-heading {
+    @apply text-4xl md:text-5xl font-bold mb-6;
+}
+
+.about-heading-gold {
+    @apply text-4xl md:text-5xl font-bold mb-6;
+    color: #F8D77D;
+}
+
+/* Text sizing inside about-section */
+.about-section h2 {
+    font-size: clamp(2.4rem, 4.6vw, 3.2rem);
+    font-weight: 800;
+    text-align: left;
+    line-height: 1.2;
+    color: #0C6B73;
+    margin-bottom: var(--about-title-mb)
+}
+.about-section p,
+.about-section li {
+    font-size: clamp(1.05rem, 1.2vw + 0.45rem, 1.35rem);
+    line-height: 1.8;
+    opacity: 0.92;
+    text-align: justify;
+    max-width: 65ch;
+    margin-inline: auto;
+}
+.about-section .about-text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--about-list-gap)
+}
+@media (max-width: 768px){
+    .about-section h2 {
+        font-size: clamp(2rem, 6vw, 2.4rem);
+        text-align: left;
+    }
+    .about-section p,
+    .about-section li {
+        font-size: clamp(1rem, 4vw, 1.2rem);
+        line-height: 1.75;
+        text-align: left;
+    }
+}
+
+@media (max-width: 1300px){
+    .about-section h2{
+        font-size: clamp(2.1rem, 4.2vw, 2.9rem);
+        line-height: 1.18;
+    }
+    .about-section p,
+    .about-section li{
+        font-size: clamp(1rem, 3vw, 1.2rem);
+        line-height: 1.65;
+    }
+}
+
+#about-5,
+#about-4,
+#about-company,
+#apartments {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+@media (max-width: 1300px){
+    .about-section,
+    #about-4,
+    #about-5,
+    #about-company,
+    #apartments{
+        scroll-snap-align: none;
+        scroll-snap-stop: normal;
+    }
+}
+
+/* About page specific overrides */
+#about #unit-models p,
+#about #unit-models li {
+    font-size: 20px !important;
+    line-height: 1.55 !important;
+}
+#about .about-heading-gold {
+    font-size: clamp(2.2rem, 4.6vw, 3rem);
+    line-height: 1.25;
+}
+#about .about4-title {
+    font-size: clamp(2.3rem, 4.8vw, 3.2rem);
+}
+
+/* About #5 typography */
+#about-5 p{
+    font-size: 22px;
+    line-height: 1.7;
+}
+#about-5 li{
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+@media (max-width: 640px){
+    .about-section{
+        min-height: auto;
+        padding: 48px 16px;
+        gap: 28px;
+    }
+    .about-section .about-text{
+        align-items: flex-start;
+        padding-right: 0;
+    }
+    .about-section .about-image img{
+        height: auto;
+        max-height: 320px;
+    }
+    .about-section .about-image{
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px){
+    .about-section{
+        padding: 40px 14px;
+        gap: 24px;
+    }
+    .about-section h2{
+        font-size: clamp(1.9rem, 7vw, 2.3rem);
+    }
+    .about-section p,
+    .about-section li{
+        font-size: clamp(0.95rem, 4.6vw, 1.1rem);
+    }
+}

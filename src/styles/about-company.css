@@ -1,0 +1,47 @@
+.about-company {
+    padding: 8rem 0rem;
+    background: white;
+    color: #0C6B73;
+}
+.about-company p{
+    font-size: clamp(1.1rem, 1.4vw + 0.5rem, 1.45rem);
+    line-height: 1.8;
+    opacity: 0.92;
+    text-align: justify;
+    max-width: 100ch;
+    margin-inline: auto;
+}
+
+.about-company .container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding-inline: 1rem;
+}
+
+.aboutco-title {
+    font-size: clamp(1.8rem, 3.8vw, 2.5rem);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #0C6B73;
+}
+
+.aboutco-text {
+    font-size: 22px;
+    line-height: 1.7;
+    opacity: 0.9;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.aboutco-subtitle {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+    color: #D89B1C;
+}
+.aboutco-text-color{
+    color: #303030;
+}
+

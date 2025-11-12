@@ -1,0 +1,11 @@
+/* Desktop scroll behavior override */
+@media (min-width:1024px){
+    html { scroll-behavior: auto; }
+}.line-inner {
+    will-change: transform, opacity;
+}
+
+
+/* Optional global overscroll setting retained */
+/* Intentionally not forcing smooth to avoid conflicts with hash scroll */
+
