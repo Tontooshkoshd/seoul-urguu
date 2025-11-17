@@ -4,16 +4,20 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { DRACOLoader } from "three/examples/jsm/loaders/DRACOLoader.js";
-import { CAMERA_MATRICES } from "../data/cameraKeyframes.js";
+import camera0 from "../../horencweb.glb(1).json";
+import camera1 from "../../horencweb.glb(2).json";
+import camera2 from "../../horencweb.glb(3).json";
+import camera3 from "../../horencweb.glb(4).json";
 
 const MODEL_PATH = "/horencweb-opt.glb";
 const TARGET_SCENE_SIZE = 350; // normalized max dimension so hero cameras see the plan
+const CAMERA_SOURCES = [camera0, camera1, camera2, camera3];
 const CAMERA_POS_EPS = 0.0004;
 const CAMERA_ROT_EPS = 0.0001;
 const DPR_RANGE = [0.6, 1]; // clamp pixel ratio to keep render cost predictable
 
-const CAMERA_KEYFRAMES = CAMERA_MATRICES.map((matrixValues)=>{
-  const matrix = new THREE.Matrix4().fromArray(matrixValues);
+const CAMERA_KEYFRAMES = CAMERA_SOURCES.map((cam)=>{
+  const matrix = new THREE.Matrix4().fromArray(cam.object.matrix);
   const position = new THREE.Vector3();
   const quaternion = new THREE.Quaternion();
   const scale = new THREE.Vector3();
