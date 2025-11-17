@@ -267,7 +267,7 @@ function About() {
                     style={{ backgroundColor: "#0C6B73" }}
                 />
                 <div className="absolute inset-0 bg-black/60" />
-                <div className="relative  z-10 grid md:grid-cols-2 gap-12 px-8 md:px-24 items-center">
+                <div className="relative z-10 grid md:grid-cols-2 gap-20 w-full max-w-[90rem] px-2 sm:px-3 lg:px-5 mx-auto items-center">
                     <motion.div
                         className="text-center md:text-left"
                         initial="hidden"

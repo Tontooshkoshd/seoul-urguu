@@ -1,3 +1,4 @@
+import {MessageCircle} from "lucide-react";
 import {useEffect, useRef, useState} from "react";
 
 const SESSION_KEY = "horenc-chatbot-session";
@@ -194,7 +195,7 @@ const ChatWidget = () => {
                 aria-pressed={isOpen}
                 onClick={toggleWindow}
             >
-                💬
+                <MessageCircle size={20} aria-hidden="true" />
             </button>
 
             {isOpen && (
